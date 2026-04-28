@@ -201,11 +201,13 @@ Còn việc chặn cài trên các loại Magisk trên là do rủi ro data củ
 
 Bonus : Phía họ có cho rằng tại sao lại ban QR bank khác, nó đều là VietQR mà? Vì mã QR chuyển khoản trong nhóm thường chỉ để mình phát lộc hay tiền free, và mình có 1 lập trường riêng là chỉ chuyển qua QR / Số tài khoản MB nếu phát lộc hay tiền free. Nếu không hài lòng thì bạn đừng nhận lộc hay tiền từ mình nữa là được mà :>
 
-Trong thời gian này, họ có lập [1 trang QNA](https://web.archive.org/web/20260130093831/https://github.com/reMBCP/rembzdefend-fix/issues/1) trong issue, để nói 11 điều về mình, chi tiết mình đã trả lời ở đây : [QNA_Explained.md](/QNA_Explained.md)
+Trong thời gian này, họ có lập [1 trang QNA](https://web.archive.org/web/20260130093831/https://github.com/reMBCP/rembzdefend-fix/issues/1) trong issue, để nói 11 điều về mình, chi tiết mình đã trả lời ở đây : [QNA_Explained.md](QNA_Explained.md)
 
 </details>
 
 Timeline khoảng 02/2026 (Nhấn Details để xem) :
+
+<details>
 
 > [Check from here](https://cuynutt.ddns.net/assets/export_rembcp/messages.html#go_to_message1006)
 
@@ -218,6 +220,8 @@ Nội dung trong File PDF có đề cập đến đoạn PMT, hay còn gọi là
 Mình cũng có sai sót là không check codename, và mình đã phải trả giá 700k cho người thân, còn AGPhong, thì do ông đó chỉ đòi mình 200k authentication, do ông đó làm fail, mình đã chuyển lại...
 
 Timeline khoảng 03/2026 : ReMBCP không có hoạt động gì nhiều trong tháng 3, chỉ lặp lại câu Redmi K50 Pro đã trả cho người thân mình chưa, và ra vẻ mình biến mất thì họ vui sướng, không có gì khác, và mình cũng không nhận xét gì về cái này
+
+</details>
 
 Timeline khoảng 04/2026 (Nhấn Details để xem) : 
 
