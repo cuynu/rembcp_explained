@@ -201,30 +201,37 @@ Còn việc chặn cài trên các loại Magisk trên là do rủi ro data củ
 
 Bonus : Phía họ có cho rằng tại sao lại ban QR bank khác, nó đều là VietQR mà? Vì mã QR chuyển khoản trong nhóm thường chỉ để mình phát lộc hay tiền free, và mình có 1 lập trường riêng là chỉ chuyển qua QR / Số tài khoản MB nếu phát lộc hay tiền free. Nếu không hài lòng thì bạn đừng nhận lộc hay tiền từ mình nữa là được mà :>
 
+Trong thời gian này, họ có lập [1 trang QNA](https://web.archive.org/web/20260130093831/https://github.com/reMBCP/rembzdefend-fix/issues/1) trong issue, để nói 11 điều về mình, chi tiết mình đã trả lời ở đây : [QNA_Explained.md](/QNA_Explained.md)
 
 </details>
 
+Timeline khoảng 02/2026 (Nhấn Details để xem) :
+
+> [Check from here](https://cuynutt.ddns.net/assets/export_rembcp/messages.html#go_to_message1006)
+
+Đây là vụ việc không liên quan đến MBCP, mà liên quan trực tiếp đến mình, kênh ReMBCP đã sử dụng vụ việc này để spam và nói xấu mình.
+
+Vụ việc này về cơ bản là do mình gây ra, mình làm brick máy K50 Pro của người thân do chạy file flash TWRP để root và backup Zalo nhưng lại chọn nhầm của K50 vì nhìn thông tin máy ghi là K50, không có Pro. Mình đã liên hệ AGPhong để nhờ Unbrick, tuy nhiên sau đó mới biết là ROM cũng tải sai model, sau đó mình tải lại của K50 Pro và AGPhong chạy, nhưng treo ở super 4% và không thể cứu lại được, mình cho người thân mượn Redmi Note 7 và qua tết mình đã thỏa thuận với người thân là đi Unbrick hoặc thay main xong hết bao nhiêu thì mình sẽ trả, và tất nhiên mình đã trả 700k cho người đó sau khi thay main khác xong. Sự việc trong thàng 2 chỉ có như vậy, thay vì MBCP thì bên họ đẩy sang vụ khác của mình để nói những điều không chuẩn mực.
+
+Nội dung trong File PDF có đề cập đến đoạn PMT, hay còn gọi là Flash, thì thực ra, mình và AGPhong chưa hề flash được gì của K50 vào máy K50 Pro, mà mới chỉ download dược DA, và việc AGPhong mất tiền Authentication BootROM. Mình cũng chưa hề flash rom ép của K50 vào và cũng không hề xóa check codename để flash cố.
+
+Mình cũng có sai sót là không check codename, và mình đã phải trả giá 700k cho người thân, còn AGPhong, thì do ông đó chỉ đòi mình 200k authentication, do ông đó làm fail, mình đã chuyển lại...
+
+Timeline khoảng 03/2026 : ReMBCP không có hoạt động gì nhiều trong tháng 3, chỉ lặp lại câu Redmi K50 Pro đã trả cho người thân mình chưa, và ra vẻ mình biến mất thì họ vui sướng, không có gì khác, và mình cũng không nhận xét gì về cái này
+
+Timeline khoảng 04/2026 (Nhấn Details để xem) : 
+
+<details>
+
+Bọn họ trong tháng 4 này, chủ yếu là nhại đi và nhại lại các câu để nói xấu mình, và không có gì mới, chỉ là các lời qua lại giữa mình và họ, mình có nói mình sẽ không quay lại nữa, tuy nhiên ngày ấy sẽ là ngày mình viết xong bản final cho file này.
+
+Mình có 1 đoạn hội thoại chat private với họ, mình sẽ để [tại đây](https://cuynutt.ddns.net/assets/export_finalrembcp/messages.html)
+
+Nội dung trong đoạn chat chủ yếu là về mình, và project, mình có hỏi các câu như muốn end thì phải như nào, nhưng bọn họ chỉ cho mình 1 hướng là "cho phép bàn luận các bank khác, ẩn root, v.v..." mình không đồng ý, và mình đã xin lỗi bọn họ vì việc chống lại fork là sai.
+
+</details>
+ 
 ## Kết luận
 
-- Sẽ có sau khi hoàn tất, hiện tại mình vẫn đang thu gom thêm thông tin liên quan.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Mình @cuynu, là 1 developer cho dự án MBCP, người đã sai trong việc ngăn cản người khác fork lại dự án vì quên mất dự án có license MIT, và có các hành động thiếu chuẩn mực với bên họ, mình là người sai, mặc dù họ cũng không đúng 100%. 
+- Xin lỗi tất cả vì mình đã gây nên 1 drama lớn như này, mình không mong muốn điều này xảy ra thêm 1 lần nào nữa. Từ sau này, mình sẽ cố gắng cải thiện chính mình và trở thành 1 developer tốt hơn nữa, thân thiện hơn với các bạn, và sẽ kìm chế hết mức có thể. Thanks.
