@@ -67,7 +67,12 @@ Tuy nhiên đây không phải là project thực tế cho user sử dụng, m�
 
 Bên phía họ có bổ sung thêm : Do MB ăn tài nguyên máy, gpu,... còn bank khác, dùng [công nghệ VNG](https://bshield.io) thì lại nhẹ hơn, nên nhắc? Nếu biết MB ăn tài nguyên máy, gpu,... từ ban đầu, tại sao lại ngó vào bên MB nhỉ, mình nghĩ nếu bank khác họ dùng OK thì không có lý do gì phải ngó qua bên mình làm gì...
 
+</details>
+
+
 Timeline sau này : KHOẢNG 11/2025 (Nhấn Details để xem)
+
+<details>
 
 - Kênh này đã leak mặt mình, thực ra mình cũng đã tự leak mặt từ trước đó, và nhiều người đã biết mặt mình. Nhưng đó không phải là vấn đề chính, vấn đề là ở username của kênh nó chuyển sang
 
@@ -187,6 +192,12 @@ Timeline khoảng 01/2026 (Nhấn Details để xem) :
 Họ đã không để ý đến mình cho đến khoảng tháng 1, khi mình code ra check và chặn Kitsune không rõ nguồn gốc : https://cuynutt.ddns.net/mbcp/mbzdefend-fix/commit/9959338b388830e48357c55e4504ff0b1cd6bb72
 
 Khi đó họ cho ra 1 repo mới là ReMBCP/ReMBZDefend-Fix, mục đích của nó là xoá mọi check, bao gồm Kitsune, check app gốc hay patch,...
+
+Tuy nhiên, họ lại không biết hay cố tình gì đó, mà xóa luôn cả check app gốc, và nếu trong case này user cài app patch, thì chắc chắn user sẽ gặp thông báo root zimperium, vì module này không dùng được trên app gốc, mà phải dùng qua app patch. Phần check Kitsune Mask hay Nirtal Magisk mình thêm bởi vì 2 loại Magisk trên là loại Magisk không rõ nguồn gốc, dev không rõ ràng và không open source, nhận thấy rủi ro cao, nên mình mới thêm vào, tuy nhiên từ sau này mình chỉ để thành cảnh báo, vẫn cho cài.
+
+Họ đang hiểu sai vấn đề ở chỗ là các loại Magisk đó có rủi ro cao, và chặn cài module ở app gốc là không đúng, thực ra thì việc chặn cài module MBZDefend-Fix trên app gốc thì là đúng, bởi vì module đó không còn có thể dùng được trên app gốc, nếu bạn xóa code check và cài vào app gốc, sau khi đợi 20s xong thì app sẽ báo màn hình root zimperium, trừ khi bạn đã làm các thao tác ẩn root nâng cao như SuSFS, TreetWheel,...
+
+Còn việc chặn cài trên các loại Magisk trên là do rủi ro data của chúng quá lớn, tuy nhiên sau này mình giới hạn thành cảnh báo, và vẫn cho cài đặt.
 
 Bonus : Phía họ có cho rằng tại sao lại ban QR bank khác, nó đều là VietQR mà? Vì mã QR chuyển khoản trong nhóm thường chỉ để mình phát lộc hay tiền free, và mình có 1 lập trường riêng là chỉ chuyển qua QR / Số tài khoản MB nếu phát lộc hay tiền free. Nếu không hài lòng thì bạn đừng nhận lộc hay tiền từ mình nữa là được mà :>
 
